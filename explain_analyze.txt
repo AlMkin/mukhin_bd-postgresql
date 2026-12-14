@@ -1,0 +1,159 @@
+PostgreSQL 14.17. Сравнение трёх вариантов запроса из sql/04_explain.sql.
+EXPLAIN (ANALYZE, BUFFERS, TIMING OFF). Для каждого варианта выполнены прогрев и пять замеров.
+Приведён полный план замера с медианным временем.
+
+1. Исходный запрос без индекса по дате
+Замеры, мс — 8.929, 8.450, 8.170, 8.049, 8.418. Медиана — 8.418 мс.
+
+Limit  (cost=11910.46..11910.47 rows=5 width=86) (actual rows=5 loops=1)
+  Buffers: shared hit=7828
+  ->  Sort  (cost=11910.46..11910.50 rows=16 width=86) (actual rows=5 loops=1)
+        Sort Key: (sum((o.due_on - o.starts_on))) DESC, (sum((((o.due_on - o.starts_on))::numeric * i.daily_rate_rub))) DESC, u.model_id
+        Sort Method: top-N heapsort  Memory: 25kB
+        Buffers: shared hit=7828
+        ->  Hash Join  (cost=11871.72..11910.19 rows=16 width=86) (actual rows=16 loops=1)
+              Hash Cond: (u.model_id = m.model_id)
+              Buffers: shared hit=7828
+              ->  Finalize GroupAggregate  (cost=11870.36..11908.62 rows=16 width=52) (actual rows=16 loops=1)
+                    Group Key: u.model_id
+                    Buffers: shared hit=7827
+                    ->  Gather Merge  (cost=11870.36..11908.22 rows=16 width=52) (actual rows=32 loops=1)
+                          Workers Planned: 1
+                          Workers Launched: 1
+                          Buffers: shared hit=7827
+                          ->  Partial GroupAggregate  (cost=10870.35..10906.41 rows=16 width=52) (actual rows=16 loops=2)
+                                Group Key: u.model_id
+                                Buffers: shared hit=7827
+                                ->  Sort  (cost=10870.35..10874.33 rows=1594 width=17) (actual rows=1482 loops=2)
+                                      Sort Key: u.model_id
+                                      Sort Method: quicksort  Memory: 177kB
+                                      Buffers: shared hit=7827
+                                      Worker 0:  Sort Method: quicksort  Memory: 152kB
+                                      ->  Hash Join  (cost=108.42..10785.56 rows=1594 width=17) (actual rows=1482 loops=2)
+                                            Hash Cond: (i.unit_id = u.unit_id)
+                                            Buffers: shared hit=7820
+                                            ->  Nested Loop  (cost=0.42..10673.37 rows=1594 width=17) (actual rows=1482 loops=2)
+                                                  Buffers: shared hit=7755
+                                                  ->  Parallel Seq Scan on rental_orders o  (cost=0.00..4944.59 rows=708 width=16) (actual rows=658 loops=2)
+                                                        Filter: ((starts_on >= '2026-02-02'::date) AND (starts_on < '2026-02-09'::date) AND (status = 'completed'::text))
+                                                        Rows Removed by Filter: 119342
+                                                        Buffers: shared hit=2474
+                                                  ->  Index Scan using rental_items_pkey on rental_items i  (cost=0.42..8.07 rows=2 width=17) (actual rows=2 loops=1317)
+                                                        Index Cond: (order_id = o.order_id)
+                                                        Buffers: shared hit=5281
+                                            ->  Hash  (cost=63.00..63.00 rows=3600 width=8) (actual rows=3600 loops=2)
+                                                  Buckets: 4096  Batches: 1  Memory Usage: 173kB
+                                                  Buffers: shared hit=54
+                                                  ->  Seq Scan on equipment_units u  (cost=0.00..63.00 rows=3600 width=8) (actual rows=3600 loops=2)
+                                                        Buffers: shared hit=54
+              ->  Hash  (cost=1.16..1.16 rows=16 width=38) (actual rows=16 loops=1)
+                    Buckets: 1024  Batches: 1  Memory Usage: 10kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on equipment_models m  (cost=0.00..1.16 rows=16 width=38) (actual rows=16 loops=1)
+                          Buffers: shared hit=1
+Planning Time: 0.001 ms
+Execution Time: 8.418 ms
+
+2. Исходный запрос с частичным индексом
+Замеры, мс — 13.675, 13.638, 13.409, 13.289, 13.107. Медиана — 13.409 мс.
+
+Limit  (cost=7548.15..7548.17 rows=5 width=86) (actual rows=5 loops=1)
+  Buffers: shared hit=3623
+  ->  Sort  (cost=7548.15..7548.19 rows=16 width=86) (actual rows=5 loops=1)
+        Sort Key: (sum((o.due_on - o.starts_on))) DESC, (sum((((o.due_on - o.starts_on))::numeric * i.daily_rate_rub))) DESC, u.model_id
+        Sort Method: top-N heapsort  Memory: 25kB
+        Buffers: shared hit=3623
+        ->  Hash Join  (cost=7517.78..7547.89 rows=16 width=86) (actual rows=16 loops=1)
+              Hash Cond: (u.model_id = m.model_id)
+              Buffers: shared hit=3623
+              ->  Finalize GroupAggregate  (cost=7516.42..7546.31 rows=16 width=52) (actual rows=16 loops=1)
+                    Group Key: u.model_id
+                    Buffers: shared hit=3622
+                    ->  Gather Merge  (cost=7516.42..7545.71 rows=32 width=52) (actual rows=48 loops=1)
+                          Workers Planned: 2
+                          Workers Launched: 2
+                          Buffers: shared hit=3622
+                          ->  Partial GroupAggregate  (cost=6516.39..6542.00 rows=16 width=52) (actual rows=16 loops=3)
+                                Group Key: u.model_id
+                                Buffers: shared hit=3622
+                                ->  Sort  (cost=6516.39..6519.22 rows=1129 width=17) (actual rows=988 loops=3)
+                                      Sort Key: u.model_id
+                                      Sort Method: quicksort  Memory: 139kB
+                                      Buffers: shared hit=3622
+                                      Worker 0:  Sort Method: quicksort  Memory: 94kB
+                                      Worker 1:  Sort Method: quicksort  Memory: 96kB
+                                      ->  Hash Join  (cost=175.55..6459.15 rows=1129 width=17) (actual rows=988 loops=3)
+                                            Hash Cond: (i.unit_id = u.unit_id)
+                                            Buffers: shared hit=3608
+                                            ->  Hash Join  (cost=67.55..6348.19 rows=1129 width=17) (actual rows=988 loops=3)
+                                                  Hash Cond: (i.order_id = o.order_id)
+                                                  Buffers: shared hit=3505
+                                                  ->  Parallel Seq Scan on rental_items i  (cost=0.00..5690.00 rows=225000 width=17) (actual rows=180000 loops=3)
+                                                        Buffers: shared hit=3440
+                                                  ->  Hash  (cost=52.50..52.50 rows=1204 width=16) (actual rows=1317 loops=3)
+                                                        Buckets: 2048  Batches: 1  Memory Usage: 78kB
+                                                        Buffers: shared hit=35
+                                                        ->  Index Only Scan using rental_orders_completed_start_idx on rental_orders o  (cost=0.42..52.50 rows=1204 width=16) (actual rows=1317 loops=3)
+                                                              Index Cond: ((starts_on >= '2026-02-02'::date) AND (starts_on < '2026-02-09'::date))
+                                                              Heap Fetches: 0
+                                                              Buffers: shared hit=35
+                                            ->  Hash  (cost=63.00..63.00 rows=3600 width=8) (actual rows=3600 loops=3)
+                                                  Buckets: 4096  Batches: 1  Memory Usage: 173kB
+                                                  Buffers: shared hit=81
+                                                  ->  Seq Scan on equipment_units u  (cost=0.00..63.00 rows=3600 width=8) (actual rows=3600 loops=3)
+                                                        Buffers: shared hit=81
+              ->  Hash  (cost=1.16..1.16 rows=16 width=38) (actual rows=16 loops=1)
+                    Buckets: 1024  Batches: 1  Memory Usage: 10kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on equipment_models m  (cost=0.00..1.16 rows=16 width=38) (actual rows=16 loops=1)
+                          Buffers: shared hit=1
+Planning Time: 0.001 ms
+Execution Time: 13.409 ms
+
+3. С частичным индексом и агрегацией по заказу
+Замеры, мс — 3.970, 5.888, 4.351, 4.148, 4.290. Медиана — 4.290 мс.
+
+Limit  (cost=32642.35..32642.36 rows=2 width=86) (actual rows=5 loops=1)
+  Buffers: shared hit=14181
+  ->  Sort  (cost=32642.35..32642.36 rows=2 width=86) (actual rows=5 loops=1)
+        Sort Key: ((sum(((count(*)) * (o.due_on - o.starts_on))))::bigint) DESC, (sum(((sum(i.daily_rate_rub)) * ((o.due_on - o.starts_on))::numeric))) DESC, u.model_id
+        Sort Method: top-N heapsort  Memory: 25kB
+        Buffers: shared hit=14181
+        ->  Hash Join  (cost=32582.07..32642.34 rows=2 width=86) (actual rows=16 loops=1)
+              Hash Cond: (u.model_id = m.model_id)
+              Buffers: shared hit=14181
+              ->  GroupAggregate  (cost=32580.71..32640.96 rows=2 width=52) (actual rows=16 loops=1)
+                    Group Key: u.model_id
+                    Buffers: shared hit=14180
+                    ->  Sort  (cost=32580.71..32586.73 rows=2408 width=52) (actual rows=2277 loops=1)
+                          Sort Key: u.model_id
+                          Sort Method: quicksort  Memory: 274kB
+                          Buffers: shared hit=14180
+                          ->  Nested Loop  (cost=27.24..32445.46 rows=2408 width=52) (actual rows=2277 loops=1)
+                                Buffers: shared hit=14180
+                                ->  Index Only Scan using rental_orders_completed_start_idx on rental_orders o  (cost=0.42..52.50 rows=1204 width=16) (actual rows=1317 loops=1)
+                                      Index Cond: ((starts_on >= '2026-02-02'::date) AND (starts_on < '2026-02-09'::date))
+                                      Heap Fetches: 0
+                                      Buffers: shared hit=11
+                                ->  GroupAggregate  (cost=26.82..26.86 rows=2 width=44) (actual rows=2 loops=1317)
+                                      Group Key: u.model_id
+                                      Buffers: shared hit=14169
+                                      ->  Sort  (cost=26.82..26.82 rows=2 width=9) (actual rows=2 loops=1317)
+                                            Sort Key: u.model_id
+                                            Sort Method: quicksort  Memory: 25kB
+                                            Buffers: shared hit=14169
+                                            ->  Nested Loop  (cost=0.71..26.81 rows=2 width=9) (actual rows=2 loops=1317)
+                                                  Buffers: shared hit=14169
+                                                  ->  Index Scan using rental_items_pkey on rental_items i  (cost=0.42..10.21 rows=2 width=9) (actual rows=2 loops=1317)
+                                                        Index Cond: (order_id = o.order_id)
+                                                        Buffers: shared hit=5280
+                                                  ->  Index Scan using equipment_units_pkey on equipment_units u  (cost=0.28..8.30 rows=1 width=8) (actual rows=1 loops=2963)
+                                                        Index Cond: (unit_id = i.unit_id)
+                                                        Buffers: shared hit=8889
+              ->  Hash  (cost=1.16..1.16 rows=16 width=38) (actual rows=16 loops=1)
+                    Buckets: 1024  Batches: 1  Memory Usage: 10kB
+                    Buffers: shared hit=1
+                    ->  Seq Scan on equipment_models m  (cost=0.00..1.16 rows=16 width=38) (actual rows=16 loops=1)
+                          Buffers: shared hit=1
+Planning Time: 0.001 ms
+Execution Time: 4.290 ms

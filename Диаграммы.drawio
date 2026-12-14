@@ -1,0 +1,393 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile pages="2" compressed="false">
+  <diagram id="er" name="ER-диаграмма">
+    <mxGraphModel grid="1" gridSize="10" guides="1" page="1" pageWidth="842" pageHeight="596" pageScale="1" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="customers" parent="1" vertex="1" value="customers" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="151" y="66" width="160" height="82.75" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_key_0" parent="customers" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_field_0" parent="customers" vertex="1" value="customer_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_field_1" parent="customers" vertex="1" value="full_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_key_2" parent="customers" vertex="1" value="UQ" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="43.1" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_field_2" parent="customers" vertex="1" value="email" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_field_3" parent="customers" vertex="1" value="phone" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="54.65" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="customers_field_4" parent="customers" vertex="1" value="registered_on" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="66.2" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders" parent="1" vertex="1" value="rental_orders" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="357" y="66" width="160" height="105.85" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_key_0" parent="rental_orders" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_0" parent="rental_orders" vertex="1" value="order_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_key_1" parent="rental_orders" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_1" parent="rental_orders" vertex="1" value="customer_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_key_2" parent="rental_orders" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="43.1" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_2" parent="rental_orders" vertex="1" value="branch_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_3" parent="rental_orders" vertex="1" value="ordered_at" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="54.65" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_4" parent="rental_orders" vertex="1" value="starts_on" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="66.2" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_5" parent="rental_orders" vertex="1" value="due_on" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="77.75" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_orders_field_6" parent="rental_orders" vertex="1" value="status" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="89.3" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="branches" parent="1" vertex="1" value="branches" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="563" y="66" width="160" height="59.65" as="geometry"/>
+        </mxCell>
+        <mxCell id="branches_key_0" parent="branches" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="branches_field_0" parent="branches" vertex="1" value="branch_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="branches_key_1" parent="branches" vertex="1" value="UQ" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="branches_field_1" parent="branches" vertex="1" value="branch_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="branches_field_2" parent="branches" vertex="1" value="address" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments" parent="1" vertex="1" value="payments" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="151" y="204" width="160" height="117.4" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_key_0" parent="payments" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_0" parent="payments" vertex="1" value="payment_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_key_1" parent="payments" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_1" parent="payments" vertex="1" value="order_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_key_2" parent="payments" vertex="1" value="UQ" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="43.1" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_2" parent="payments" vertex="1" value="operation_code" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_3" parent="payments" vertex="1" value="attempted_at" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="54.65" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_4" parent="payments" vertex="1" value="paid_at" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="66.2" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_5" parent="payments" vertex="1" value="amount_rub" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="77.75" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_6" parent="payments" vertex="1" value="method" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="89.3" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="payments_field_7" parent="payments" vertex="1" value="status" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="100.85" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_items" parent="1" vertex="1" value="rental_items" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="357" y="204" width="160" height="59.65" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_items_key_0" parent="rental_items" vertex="1" value="PK, FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_items_field_0" parent="rental_items" vertex="1" value="order_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_items_key_1" parent="rental_items" vertex="1" value="PK, FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_items_field_1" parent="rental_items" vertex="1" value="unit_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rental_items_field_2" parent="rental_items" vertex="1" value="daily_rate_rub" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units" parent="1" vertex="1" value="equipment_units" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="563" y="204" width="160" height="71.2" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_key_0" parent="equipment_units" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_field_0" parent="equipment_units" vertex="1" value="unit_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_key_1" parent="equipment_units" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_field_1" parent="equipment_units" vertex="1" value="model_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_key_2" parent="equipment_units" vertex="1" value="UQ" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="43.1" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_field_2" parent="equipment_units" vertex="1" value="inventory_code" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_units_field_3" parent="equipment_units" vertex="1" value="condition_code" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="54.65" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_categories" parent="1" vertex="1" value="equipment_categories" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="357" y="337" width="160" height="48.1" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_categories_key_0" parent="equipment_categories" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_categories_field_0" parent="equipment_categories" vertex="1" value="category_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_categories_key_1" parent="equipment_categories" vertex="1" value="UQ" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_categories_field_1" parent="equipment_categories" vertex="1" value="category_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models" parent="1" vertex="1" value="equipment_models" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="563" y="337" width="160" height="71.2" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_key_0" parent="equipment_models" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_field_0" parent="equipment_models" vertex="1" value="model_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_key_1" parent="equipment_models" vertex="1" value="FK, UQ¹" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="31.55" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_field_1" parent="equipment_models" vertex="1" value="category_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="31.55" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_key_2" parent="equipment_models" vertex="1" value="UQ¹" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="43.1" width="37" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_field_2" parent="equipment_models" vertex="1" value="model_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="43.1" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="equipment_models_field_3" parent="equipment_models" vertex="1" value="base_daily_rate_rub" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="54.65" width="115" height="11.55" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" source="customers" target="rental_orders" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=1;exitY=0.5076;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.3968;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel2" source="branches" target="rental_orders" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0;exitY=0.7041;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.3968;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel3" source="rental_orders" target="rental_items" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.5813;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5813;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel4" source="rental_orders" target="payments" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.1938;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="388" y="185"/>
+              <mxPoint x="231" y="185"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel5" source="equipment_units" target="rental_items" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0;exitY=0.5758;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.6873;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel6" source="equipment_models" target="equipment_units" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel7" source="equipment_categories" target="equipment_models" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=1;exitY=0.8108;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5478;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" parent="1" vertex="1" value="ER-диаграмма" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="241" y="10" width="360" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="legend" parent="1" vertex="1" value="PK — первичный ключ, FK — внешний ключ, UQ — уникальность, UQ¹ — уникальная пара полей." style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=center;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="100" y="423" width="642" height="22" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="star" name="Схема «звезда»">
+    <mxGraphModel grid="1" gridSize="10" guides="1" page="1" pageWidth="596" pageHeight="640" pageScale="1" background="#ffffff">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="dim_equipment" parent="1" vertex="1" value="dim_equipment" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="247.5" y="57" width="146" height="103" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_key_0" parent="dim_equipment" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_field_0" parent="dim_equipment" vertex="1" value="unit_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_key_1" parent="dim_equipment" vertex="1" value="UQ" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="33" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_field_1" parent="dim_equipment" vertex="1" value="inventory_code" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="33" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_field_2" parent="dim_equipment" vertex="1" value="model_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="46" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_field_3" parent="dim_equipment" vertex="1" value="model_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="59" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_field_4" parent="dim_equipment" vertex="1" value="category_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="72" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_equipment_field_5" parent="dim_equipment" vertex="1" value="category_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="85" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_customer" parent="1" vertex="1" value="dim_customer" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="85" y="202" width="129" height="51" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_customer_key_0" parent="dim_customer" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_customer_field_0" parent="dim_customer" vertex="1" value="customer_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="84" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_customer_field_1" parent="dim_customer" vertex="1" value="full_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="33" width="84" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental" parent="1" vertex="1" value="fact_rental" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="247.5" y="202" width="146" height="142" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_key_0" parent="fact_rental" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_0" parent="fact_rental" vertex="1" value="order_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_key_1" parent="fact_rental" vertex="1" value="PK, FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="33" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_1" parent="fact_rental" vertex="1" value="unit_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="33" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_key_2" parent="fact_rental" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="46" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_2" parent="fact_rental" vertex="1" value="customer_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="46" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_key_3" parent="fact_rental" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="59" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_3" parent="fact_rental" vertex="1" value="branch_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="59" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_key_4" parent="fact_rental" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="72" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_4" parent="fact_rental" vertex="1" value="starts_on" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="72" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_key_5" parent="fact_rental" vertex="1" value="FK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="85" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_5" parent="fact_rental" vertex="1" value="due_on" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="85" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_6" parent="fact_rental" vertex="1" value="daily_rate_rub" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="98" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_7" parent="fact_rental" vertex="1" value="rental_days" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="111" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="fact_rental_field_8" parent="fact_rental" vertex="1" value="accrued_rub" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="124" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_branch" parent="1" vertex="1" value="dim_branch" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="426" y="202" width="129" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_branch_key_0" parent="dim_branch" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_branch_field_0" parent="dim_branch" vertex="1" value="branch_id" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="84" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_branch_field_1" parent="dim_branch" vertex="1" value="branch_name" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="33" width="84" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_branch_field_2" parent="dim_branch" vertex="1" value="address" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="46" width="84" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date" parent="1" vertex="1" value="dim_date" style="swimlane;horizontal=1;startSize=20;rounded=0;html=0;collapsible=0;container=1;recursiveResize=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;strokeWidth=1;fontFamily=Arial;fontSize=10;fontStyle=1;fontColor=#000000;">
+          <mxGeometry x="247.5" y="391" width="146" height="103" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_key_0" parent="dim_date" vertex="1" value="PK" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=8;fontStyle=1;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="6" y="20" width="37" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_field_0" parent="dim_date" vertex="1" value="calendar_date" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="20" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_field_1" parent="dim_date" vertex="1" value="year_no" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="33" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_field_2" parent="dim_date" vertex="1" value="quarter_no" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="46" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_field_3" parent="dim_date" vertex="1" value="month_no" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="59" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_field_4" parent="dim_date" vertex="1" value="week_start" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="72" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="dim_date_field_5" parent="dim_date" vertex="1" value="iso_weekday" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=left;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="42" y="85" width="101" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel1" source="dim_equipment" target="fact_rental" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel2" source="dim_customer" target="fact_rental" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=1;exitY=0.8431;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.3028;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel3" source="dim_branch" target="fact_rental" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0;exitY=0.6719;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.3028;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel4" source="dim_date" target="fact_rental" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.3767;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.3767;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="rel5" source="dim_date" target="fact_rental" parent="1" edge="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeColor=#000000;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;exitX=0.637;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.637;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="title" parent="1" vertex="1" value="Схема «звезда»" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=15;fontStyle=0;align=center;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="118" y="10" width="360" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="start_date_role" parent="1" vertex="1" value="начало" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=center;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="248" y="364" width="50" height="13" as="geometry"/>
+        </mxCell>
+        <mxCell id="due_date_role" parent="1" vertex="1" value="возврат" style="text;html=0;spacing=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontColor=#000000;whiteSpace=wrap;overflow=hidden;fontSize=9;fontStyle=0;align=center;verticalAlign=middle;rotatable=0;connectable=0;">
+          <mxGeometry x="347" y="364" width="55" height="13" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
